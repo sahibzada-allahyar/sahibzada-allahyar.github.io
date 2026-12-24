@@ -186,7 +186,7 @@ footer {
   .banner, .linkcols { grid-template-columns: 1fr; }
   .banner:has(.portrait) { grid-template-columns: 1fr; }
   .who-top { display: block; }
-  .who-top .sidelinks { justify-content: flex-start; max-width: none; margin-top: 0.35rem; }
+  .who-top .sidelinks { display: none; }
   .portrait figcaption { width: 180px; }
   .toplinks a { display: inline-block; margin: 0 0.8rem 0.25rem 0; }
 }
