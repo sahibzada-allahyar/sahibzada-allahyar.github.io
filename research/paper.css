@@ -1,0 +1,13 @@
+main { max-width: 46rem; overflow-wrap: anywhere; }
+article { line-height: 1.5; }
+h1 { font-size: clamp(1.55rem, 4vw, 2rem); line-height: 1.16; text-wrap: balance; }
+h2 { font-size: 1.26rem; }
+.authors { font-size: 1.13rem; margin-bottom: 0.12rem; }
+.source { margin-top: 0; color: #484848; }
+.actions { border-bottom: 1px solid #bbb; padding: 0.2rem 0 0.9rem; }
+.actions a, footer a { white-space: nowrap; }
+summary { cursor: pointer; color: #0000ee; text-decoration: underline; }
+pre { padding: 0.85rem 1rem; line-height: 1.5; background: #f5f5f5; font-size: 0.88rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #bbb; padding-top: 0.75rem; }
+math { font-size: 1.02em; }
+@media (max-width: 420px) { math { font-size: 0.92em; } }

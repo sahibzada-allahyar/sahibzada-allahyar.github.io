@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers — Sahibzada Allahyar</title>
+  <meta name="description" content="GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers. Sahibzada Allahyar, Julia White, Dhruv Atreja, George Hurn-Maloney, Urchade Zaratiana. arXiv 2611.26509v2, 2026.">
+  <link rel="canonical" href="https://sahibzada-allahyar.github.io/research/glide/">
+  <link rel="stylesheet" href="/style.css?v=12">
+  <link rel="stylesheet" href="/research/paper.css">
+  <link rel="alternate" type="application/pdf" href="https://sahibzada-allahyar.github.io/research/glide/glide.pdf">
+  <meta name="citation_title" content="GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers">
+  <meta name="citation_author" content="Sahibzada Allahyar">
+  <meta name="citation_author" content="Julia White">
+  <meta name="citation_author" content="Dhruv Atreja">
+  <meta name="citation_author" content="George Hurn-Maloney">
+  <meta name="citation_author" content="Urchade Zaratiana">
+  <meta name="citation_publication_date" content="2026/11/19">
+  <meta name="citation_abstract_html_url" content="https://sahibzada-allahyar.github.io/research/glide/">
+  <meta name="citation_pdf_url" content="https://sahibzada-allahyar.github.io/research/glide/glide.pdf">
+  <meta name="citation_doi" content="10.48550/arXiv.2611.26509">
+  <meta name="citation_technical_report_institution" content="arXiv">
+  <meta name="citation_technical_report_number" content="arxiv:2611.26509v2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers",
+  "headline": "GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sahibzada Allahyar",
+      "url": "https://sahibzada-allahyar.github.io/",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=czDZApEAAAAJ&hl=en",
+        "https://orcid.org/0009-0001-2146-0538"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Julia White"
+    },
+    {
+      "@type": "Person",
+      "name": "Dhruv Atreja"
+    },
+    {
+      "@type": "Person",
+      "name": "George Hurn-Maloney"
+    },
+    {
+      "@type": "Person",
+      "name": "Urchade Zaratiana"
+    }
+  ],
+  "datePublished": "2026-11-19",
+  "url": "https://sahibzada-allahyar.github.io/research/glide/",
+  "sameAs": "https://arxiv.org/abs/2611.26509v2",
+  "version": "2611.26509v2",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://sahibzada-allahyar.github.io/research/glide/glide.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "identifier": "https://doi.org/10.48550/arXiv.2611.26509",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="toplinks" aria-label="Pages">
+    <a href="/">Sahibzada Allahyar</a>
+    <a href="/research.html">All publications</a>
+  </nav>
+  <main id="content">
+    <article>
+      <h1>GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers</h1>
+      <p class="authors">Sahibzada Allahyar, Julia White, Dhruv Atreja, George Hurn-Maloney, Urchade Zaratiana</p>
+      <p class="source">19 November 2026 · Revised 21 November 2026 · <a href="https://arxiv.org/abs/2611.26509v2">arXiv 2611.26509v2</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+      <p class="actions"><strong><a href="glide.pdf">Read PDF</a></strong> · <a href="#citation">Cite this paper</a> · <a href="citation.bib" download="allahyar2026glide.bib">Download BibTeX</a></p>
+      <h2>Abstract</h2>
+      <p>Decision models score candidate answers in a single forward pass, but the intermediate reasoning that improves decision quality adds latency. We introduce GLiDE, a family of decision models from 0.4B to 27B parameters that distills reasoning into single-pass inference. Building on Qwen&#x27;s hybrid architecture, GLiDE removes causal masking from full-attention layers so that context, question and candidate answers interact bidirectionally. It is trained with soft-target distillation from multiple teachers, including a reasoning model, and progressive post-training on diverse decision tasks. On the Hugging Face Decision Index, each of the five GLiDE models outscores every alternative of equal or smaller size. GLiDE V1.2 (27B) ranks first on edition 0.4.1 (22 October 2026) with a hidden-set score of 71.52, 2.0% calibration error and 92.9 ms median latency on one GPU, and shares first place on all three versions of the Artificial Analysis Decision Index. Both leaderboards are run by their maintainers on closed test sets. With checkpoint averaging and recurrent depth, GLiDE 27B reaches 73.37.</p>
+      <h2 id="citation">Suggested citation</h2>
+      <p>Sahibzada Allahyar, Julia White, Dhruv Atreja, George Hurn-Maloney, Urchade Zaratiana (2026). <cite>GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers</cite>. arXiv 2611.26509v2. <a href="https://doi.org/10.48550/arXiv.2611.26509">10.48550/arXiv.2611.26509</a>.</p>
+      <details>
+        <summary>BibTeX</summary>
+        <pre><code>@misc{allahyar2026glide,
+  author = {Allahyar, Sahibzada and White, Julia and Atreja, Dhruv and Hurn-Maloney, George and Zaratiana, Urchade},
+  title = {{GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers}},
+  year = {2026},
+  eprint = {2611.26509},
+  archivePrefix = {arXiv},
+  note = {Version 2},
+  doi = {10.48550/arXiv.2611.26509},
+  url = {https://arxiv.org/abs/2611.26509v2}
+}</code></pre>
+      </details>
+      <h2>Related materials</h2>
+      <p><a href="https://arxiv.org/abs/2611.26509v1">arXiv v1</a></p>
+    </article>
+    <footer>More from <a href="/">Sahibzada Allahyar</a> · <a href="https://scholar.google.com/citations?user=czDZApEAAAAJ&amp;hl=en" rel="me">Google Scholar</a> · <a href="https://orcid.org/0009-0001-2146-0538">ORCID</a></footer>
+  </main>
+</body>
+</html>

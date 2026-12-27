@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic LLM Routers are Often Misguided — Sahibzada Allahyar</title>
+  <meta name="description" content="Dynamic LLM Routers are Often Misguided. Sam Wang, Julia White, Sahibzada Allahyar, Dhruv Atreja, Urchade Zaratiana, Kelton Zhang. arXiv 2610.02762v1, 2026.">
+  <link rel="canonical" href="https://sahibzada-allahyar.github.io/research/dynamic-llm-routers/">
+  <link rel="stylesheet" href="/style.css?v=12">
+  <link rel="stylesheet" href="/research/paper.css">
+  <link rel="alternate" type="application/pdf" href="https://sahibzada-allahyar.github.io/research/dynamic-llm-routers/dynamic-llm-routers.pdf">
+  <meta name="citation_title" content="Dynamic LLM Routers are Often Misguided">
+  <meta name="citation_author" content="Sam Wang">
+  <meta name="citation_author" content="Julia White">
+  <meta name="citation_author" content="Sahibzada Allahyar">
+  <meta name="citation_author" content="Dhruv Atreja">
+  <meta name="citation_author" content="Urchade Zaratiana">
+  <meta name="citation_author" content="Kelton Zhang">
+  <meta name="citation_publication_date" content="2026/10/02">
+  <meta name="citation_abstract_html_url" content="https://sahibzada-allahyar.github.io/research/dynamic-llm-routers/">
+  <meta name="citation_pdf_url" content="https://sahibzada-allahyar.github.io/research/dynamic-llm-routers/dynamic-llm-routers.pdf">
+  <meta name="citation_doi" content="10.48550/arXiv.2610.02762">
+  <meta name="citation_technical_report_institution" content="arXiv">
+  <meta name="citation_technical_report_number" content="arxiv:2610.02762v1">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Dynamic LLM Routers are Often Misguided",
+  "headline": "Dynamic LLM Routers are Often Misguided",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sam Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Julia White"
+    },
+    {
+      "@type": "Person",
+      "name": "Sahibzada Allahyar",
+      "url": "https://sahibzada-allahyar.github.io/",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=czDZApEAAAAJ&hl=en",
+        "https://orcid.org/0009-0001-2146-0538"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Dhruv Atreja"
+    },
+    {
+      "@type": "Person",
+      "name": "Urchade Zaratiana"
+    },
+    {
+      "@type": "Person",
+      "name": "Kelton Zhang"
+    }
+  ],
+  "datePublished": "2026-10-02",
+  "url": "https://sahibzada-allahyar.github.io/research/dynamic-llm-routers/",
+  "sameAs": "https://arxiv.org/abs/2610.02762v1",
+  "version": "2610.02762v1",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://sahibzada-allahyar.github.io/research/dynamic-llm-routers/dynamic-llm-routers.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "identifier": "https://doi.org/10.48550/arXiv.2610.02762",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="toplinks" aria-label="Pages">
+    <a href="/">Sahibzada Allahyar</a>
+    <a href="/research.html">All publications</a>
+  </nav>
+  <main id="content">
+    <article>
+      <h1>Dynamic LLM Routers are Often Misguided</h1>
+      <p class="authors">Sam Wang, Julia White, Sahibzada Allahyar, Dhruv Atreja, Urchade Zaratiana, Kelton Zhang</p>
+      <p class="source">2 October 2026 · <a href="https://arxiv.org/abs/2610.02762v1">arXiv 2610.02762v1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+      <p class="actions"><strong><a href="dynamic-llm-routers.pdf">Read PDF</a></strong> · <a href="#citation">Cite this paper</a> · <a href="citation.bib" download="wang2026dynamic.bib">Download BibTeX</a></p>
+      <h2>Abstract</h2>
+      <p>Dynamic LLM routers promise to cut inference costs by sending each query to the cheapest model that can answer it correctly. We analyze six commercial routers across 14 settings on a diverse benchmark spanning eight task categories, finding that none of them outperforms a router that randomly selects between two well-chosen models at matched cost. Some underperform by more than 10 percentage points. We trace this gap to four patterns prevalent across routers: difficulty blindness, length reversal, semantic matching, and roster suboptimality. We show that the first three are what the standard objective rewards: cost-accuracy Pareto efficiency on realized costs favors escalating moderately hard queries over the hardest ones, shorter queries over longer ones, and routing by a query&#x27;s source over its difficulty. We also argue that the two assumptions that would justify large rosters, model granularity and model specialization, do not hold empirically. We propose an alternative evaluation methodology that does not reward these patterns, and as a proof of concept, we design a simple two-model router that avoids all four. Nevertheless, its gain over random routing is limited, because a well-chosen roster leaves little to route.</p>
+      <h2 id="citation">Suggested citation</h2>
+      <p>Sam Wang, Julia White, Sahibzada Allahyar, Dhruv Atreja, Urchade Zaratiana, Kelton Zhang (2026). <cite>Dynamic LLM Routers are Often Misguided</cite>. arXiv 2610.02762v1. <a href="https://doi.org/10.48550/arXiv.2610.02762">10.48550/arXiv.2610.02762</a>.</p>
+      <details>
+        <summary>BibTeX</summary>
+        <pre><code>@misc{wang2026dynamic,
+  author = {Wang, Sam and White, Julia and Allahyar, Sahibzada and Atreja, Dhruv and Zaratiana, Urchade and Zhang, Kelton},
+  title = {{Dynamic LLM Routers are Often Misguided}},
+  year = {2026},
+  eprint = {2610.02762},
+  archivePrefix = {arXiv},
+  note = {Version 1},
+  doi = {10.48550/arXiv.2610.02762},
+  url = {https://arxiv.org/abs/2610.02762v1}
+}</code></pre>
+      </details>
+
+    </article>
+    <footer>More from <a href="/">Sahibzada Allahyar</a> · <a href="https://scholar.google.com/citations?user=czDZApEAAAAJ&amp;hl=en" rel="me">Google Scholar</a> · <a href="https://orcid.org/0009-0001-2146-0538">ORCID</a></footer>
+  </main>
+</body>
+</html>
